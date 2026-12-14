@@ -54,7 +54,7 @@ projectForm.addEventListener('submit',event=>{
   if(!projectForm.reportValidity()) return;
   const fields=new FormData(projectForm);
   const labels={name:'Name',business:'Business / brand',email:'Reply email',service:'Service',budget:'Estimated budget',deadline:'Target timeline',brief:'Project brief'};
-  const body=[...fields.entries()].map(([key,value])=>labels[key]?labels[key]+':\\n'+value:null).filter(Boolean).join('\\n\\n');
+  const body=[...fields.entries()].map(([key,value])=>labels[key]?labels[key]+':\n'+value:null).filter(Boolean).join('\n\n');
   const subject='New VAELOTHRIX DESIGN project enquiry';
   document.getElementById('formmsg').textContent='Opening your email app with the completed enquiry. Review it and tap Send to deliver it.';
   window.location.href='mailto:kyoshiraizen@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
