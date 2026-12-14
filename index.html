@@ -33,10 +33,7 @@
 </div><p class="note">To keep each package fair and deliverable: the client supplies approved text, brand assets, photos and (for video editing) raw footage. Packages cover design and editing only — not on-location shoots, paid stock, printing, ad spend, posting or editable source files. One revision round means one consolidated feedback list. Extra deliverables, major changes and rush work are quoted separately. Prices are starting rates; scope and schedule are confirmed in writing before payment and work begins.</p></section>
 <section class="wrap section"><div class="section-head"><div><div class="eyebrow">05 / Good to know</div><h2>Questions,<br>answered.</h2></div></div><div class="faq"><details><summary>Do you work with businesses outside Sikkim?</summary><p>Yes. We can work remotely with businesses in other locations. Briefs, approvals and file delivery can happen online.</p></details><details><summary>How much does a project cost?</summary><p>It depends on the deliverables, complexity and timeline. Send the brief and we will provide a written quote before any work starts.</p></details><details><summary>How many revisions are included?</summary><p>The revision allowance is agreed in the quote for each project. Additional changes or new deliverables are scoped separately.</p></details><details><summary>Do you start immediately after an enquiry?</summary><p>No. First we review the brief, confirm availability and agree the scope, schedule and payment terms. Work begins after approval.</p></details><details><summary>Can you share work samples?</summary><p>Yes. We can share relevant samples and concept explorations during the discussion. Concept work is clearly distinguished from commissioned client work.</p></details></div></section>
 <section class="wrap section contact" id="contact"><div><div class="eyebrow">06 / Start a project</div><h2>Let's make<br>something<br><em>matter.</em></h2><p>Tell us what you're building. Your project enquiry will be sent to the studio by email.</p><p><a class="textlink" href="https://www.instagram.com/vaelothrix.design/" target="_blank" rel="noopener">Instagram ↗</a></p>
-<p><a class="textlink" href="mailto:kyoshiraizen@gmail.com?subject=VAELOTHRIX%20DESIGN%20project%20enquiry">Email the studio ↗</a></p></div><form class="form" id="projectForm" action="https://formsubmit.co/kyoshiraizen@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="New VAELOTHRIX DESIGN project enquiry">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_captcha" value="false">
+<p><a class="textlink" href="mailto:kyoshiraizen@gmail.com?subject=VAELOTHRIX%20DESIGN%20project%20enquiry">Email the studio ↗</a></p></div><form class="form" id="projectForm">
 <div class="field"><label for="name">Your name *</label><input id="name" name="name" required autocomplete="name" placeholder="Name"></div>
 <div class="field"><label for="business">Business / brand</label><input id="business" name="business" placeholder="Brand name"></div>
 <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
@@ -50,7 +47,17 @@
 <footer class="wrap footer"><span>© <span id="year"></span> VAELOTHRIX DESIGN. ALL RIGHTS RESERVED.</span><span>INDEPENDENT CREATIVE STUDIO · SIKKIM / WORLDWIDE</span><a href="#home">BACK TO TOP ↑</a></footer>
 <script>
 const menu=document.getElementById('menu'),nav=document.getElementById('nav');menu.addEventListener('click',()=>{nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(nav.classList.contains('open')))});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();
-// The enquiry form uses a normal HTML POST to avoid browser AJAX/CORS hangs.
-
+// Build the enquiry in the visitor's email app. No third-party form service is required.
+const projectForm=document.getElementById('projectForm');
+projectForm.addEventListener('submit',event=>{
+  event.preventDefault();
+  if(!projectForm.reportValidity()) return;
+  const fields=new FormData(projectForm);
+  const labels={name:'Name',business:'Business / brand',email:'Reply email',service:'Service',budget:'Estimated budget',deadline:'Target timeline',brief:'Project brief'};
+  const body=[...fields.entries()].map(([key,value])=>labels[key]?labels[key]+':\\n'+value:null).filter(Boolean).join('\\n\\n');
+  const subject='New VAELOTHRIX DESIGN project enquiry';
+  document.getElementById('formmsg').textContent='Opening your email app with the completed enquiry. Review it and tap Send to deliver it.';
+  window.location.href='mailto:kyoshiraizen@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
 </script>
 </body></html>
