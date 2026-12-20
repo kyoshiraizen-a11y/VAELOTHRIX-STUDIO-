@@ -1,4 +1,4 @@
-# VAELOTHRIX DESIGN — Client Delivery Playbook
+# VAELOTHRIX DESIGN STUDIO — Client Delivery Playbook
 
 Internal operating checklist for enquiries, quoting, production and delivery.
 
