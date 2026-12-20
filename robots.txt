@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kyoshiraizen-a11y.github.io/VAELOTHRIX-STUDIO-/sitemap.xml
