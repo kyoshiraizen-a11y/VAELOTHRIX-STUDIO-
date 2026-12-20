@@ -1,4 +1,4 @@
-# VAELOTHRIX DESIGN — Project Quote Template
+# VAELOTHRIX DESIGN STUDIO — Project Quote Template
 
 > Complete every field and send as a PDF or written email. Remove this note before sending.
 
@@ -45,7 +45,7 @@ Requests outside the approved scope, extra revision rounds, new directions, late
 ## Approval
 Reply with written approval of this scope, timeline and payment schedule. No work begins until approval and the agreed initial payment are received.
 
-**VAELOTHRIX DESIGN**  
+**VAELOTHRIX DESIGN STUDIO**  
 Independent creative studio · Sikkim / Worldwide  
 Instagram: https://www.instagram.com/vaelothrix.design/  
 Email: kyoshiraizen@gmail.com
