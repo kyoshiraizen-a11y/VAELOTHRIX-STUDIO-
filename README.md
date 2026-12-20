@@ -4,6 +4,8 @@ Official website and creative portfolio for VAELOTHRIX DESIGN STUDIO.
 
 ## Website
 
+Live site: https://kyoshiraizen-a11y.github.io/VAELOTHRIX-STUDIO-/
+
 The site is a responsive, single-page studio website with dedicated demonstration websites for selected business concepts.
 
 ### Main website sections
@@ -41,6 +43,8 @@ To check deployment status, open the repository's **Actions** tab.
 - Main website: `index.html`
 - Mobile Planet demonstration: `mobile-planet-demo/index.html`
 - Wellance Spa demonstration: `wellance-spa-demo/index.html`
+- Search crawler instructions: `robots.txt` and `sitemap.xml`
+- Custom not-found page: `404.html`
 - Studio operations: `CLIENT-DELIVERY-PLAYBOOK.md`
 - Project quotation structure: `PROJECT-QUOTE-TEMPLATE.md`
 
