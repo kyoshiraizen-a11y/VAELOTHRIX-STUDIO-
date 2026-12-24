@@ -2,22 +2,21 @@
 
 Official website and creative portfolio for VAELOTHRIX DESIGN STUDIO.
 
-## Website
+## Brand websites
 
-Live site: https://kyoshiraizen-a11y.github.io/VAELOTHRIX-STUDIO-/
+All three independent brand websites are published from this repository using separate paths on GitHub Pages:
 
-The site is a responsive, single-page studio website with dedicated demonstration websites for selected business concepts.
+- VAELOTHRIX DESIGN STUDIO: https://kyoshiraizen-a11y.github.io/VAELOTHRIX-STUDIO-/
+- KYŌSHI STUDIOS: https://kyoshiraizen-a11y.github.io/VAELOTHRIX-STUDIO-/kyoshi-studios/
+- GENBUKT: https://kyoshiraizen-a11y.github.io/VAELOTHRIX-STUDIO-/genbukt/
 
-### Main website sections
-- Home and studio introduction
-- Creative services
-- Concept portfolio
-- Featured website demonstrations
-- Studio philosophy and about section
-- Project process
-- Starting packages and pricing
-- Frequently asked questions
-- Project enquiry form
+## VAELOTHRIX website
+
+The responsive studio website includes:
+- Studio introduction and creative services
+- Concept portfolio and featured website demonstrations
+- Studio philosophy, process, packages and FAQs
+- Project enquiry flow
 
 ### Featured demonstrations
 - `/mobile-planet-demo/` — retail and mobile-store website concept
@@ -25,12 +24,20 @@ The site is a responsive, single-page studio website with dedicated demonstratio
 
 These are demonstration projects. They must not be described as commissioned client work or endorsements unless that status is confirmed and approved.
 
+## KYŌSHI STUDIOS website
+
+A separate responsive website for the independent game studio, covering its creative vision, first-game direction, development approach and studio enquiries. The first project is explicitly labelled early development; no unconfirmed release date, title or platform promise is published.
+
+## GENBUKT website
+
+A separate responsive website presenting GENBUKT as an early-stage venture concept exploring practical technology, consumer ideas and new ventures. It does not claim that products are launched or that the venture is registered.
+
 ## Contact
 
-- Instagram: https://www.instagram.com/vaelothrix.design/
-- Email: kyoshiraizen@gmail.com
+- VAELOTHRIX Instagram: https://www.instagram.com/vaelothrix.design/
+- Studio email: kyoshiraizen@gmail.com
 
-The project enquiry form prepares a message in the visitor's email application. The visitor reviews and sends the email; the website does not currently store or automatically submit form data.
+VAELOTHRIX's project enquiry form prepares a message in the visitor's email application. The visitor reviews and sends the email; the website does not currently store or automatically submit form data. The KYŌSHI and GENBUKT contact links also open the visitor's email application.
 
 ## Deployment
 
@@ -38,9 +45,11 @@ The repository includes a GitHub Actions workflow at `.github/workflows/deploy.y
 
 To check deployment status, open the repository's **Actions** tab.
 
-## Updating the site
+## Updating the sites
 
-- Main website: `index.html`
+- VAELOTHRIX: `index.html`
+- KYŌSHI STUDIOS: `kyoshi-studios/index.html`
+- GENBUKT: `genbukt/index.html`
 - Mobile Planet demonstration: `mobile-planet-demo/index.html`
 - Wellance Spa demonstration: `wellance-spa-demo/index.html`
 - Search crawler instructions: `robots.txt` and `sitemap.xml`
