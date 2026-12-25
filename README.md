@@ -21,6 +21,7 @@ The responsive studio website includes:
 ### Featured demonstrations
 - `/mobile-planet-demo/` — retail and mobile-store website concept
 - `/wellance-spa-demo/` — wellness and spa website concept
+- `/bespoke-sikkim-concept/` — tailored speculative hospitality creative proposal for Bespoke Sikkim; clearly labelled as an independent concept, not commissioned work
 
 These are demonstration projects. They must not be described as commissioned client work or endorsements unless that status is confirmed and approved.
 
