@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - '**.html'
+      - 'sitemap.xml'
+      - 'robots.txt'
       - '**.xml'
       - '**.txt'
       - '.github/workflows/**'
