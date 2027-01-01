@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - '**.html'
+      - '**.xml'
+      - '**.txt'
       - '.github/workflows/**'
   workflow_dispatch:
 permissions:
