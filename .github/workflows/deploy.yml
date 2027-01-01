@@ -3,12 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - '**.html'
-      - 'sitemap.xml'
-      - 'robots.txt'
-      - '**.xml'
-      - '**.txt'
-      - '.github/workflows/**'
+      - '**'
   workflow_dispatch:
 permissions:
   contents: read
